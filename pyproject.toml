@@ -1,0 +1,12 @@
+[project]
+name = "stylesync-flask"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "flask>=3.1.3",
+    "pydantic>=2.13.3",
+    "pymongo>=4.17.0",
+    "python-dotenv>=1.2.2",
+]
